@@ -1,204 +1,513 @@
-body{
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
     font-family: Arial, Helvetica, sans-serif;
-    font-size:18px;
-    color: #333;
-    background: #9d9b9d;
-    margin:0;
-    padding:0;
-}
-h1{
-    font-size:40px;
-    color:#2d3a8c;
-    margin: 20px 0 10px 0;
-
-}
-
-h3{
-    font-size:28px;
-    color: #4a5bc4;
-    margin:15px 0 10px 0;
-
-}
-section{
-    background: #fff;
-    width: 700px;
-    margin:40px auto;
-    padding:30px;
-
-}
-img{
-    display: block;
-    width: 100%;
-}
-.foto-perfil{
-    width:220px;
-    height: 300px;
-    margin: 20px;
-    border-radius: 50%;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #263442;
+    background: #f3f6fa;
 }
 
 
+/* =====================================
+   CABEÇALHO E MENU
+===================================== */
 
-nav{
-    background:#2d3a8c;
-    padding: 15px 20 px;
-    margin:0;
+header {
+    background: #142b49;
+    padding: 18px 8%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
 }
 
-
-.menu-link{
-    display:inline-block;
-    font-size: 18px;
-    margin: 0 10px 0 0;
-    background: #4a4a4a;
-    padding: 10px 20px;
-    color:#fff;
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-p{
-    font-size: 18px;
-    margin:10px 0;
-}
-
-ul{
-    margin: 10px 0;
-    padding: 0 0 0 25px;
-
-}
-
-li{
-    font-size:18px;
-    margin: 8px 0;
-
-}
-ol{
-    margin:10px;
-    padding: 0 0 0 25px;
-
-}
-
-a{
-    color:#2d3a8c;
-    
-}
-
-footer{
-    background: #1f2756;
+.logo {
     color: #ffffff;
-    font-size:16px;
-    margin: 40px 0 0 0;
-    padding: 25px 20px;
-
-}
-
-.rodape-texto{
-    color:#fff;
-    font-size: 16px;
-    margin: 5px 15px 5px 0;
-}
-.rodape-link{
-    display: inline-block;
-    color:#ffd166;
-    font-size: 16px;
-    margin: 5px 15px 5px 0;
-
-}
-
-.frase-destaque{
-    background: #ffd166;
-    color: #333333;
     font-size: 24px;
-    margin:25px;
-    padding: 20px;
-
-}
-.cartao-habilidade{
-    display:inline-block;
-    width:180px;
-    background:#e8ecff;
-    color:#2d3a8c;
-    margin: 10px 10px 10px 0;
-    padding:15px;
-
-}
-.botao{
-    display:inline-block;
-    background:#2d3a8c;
-    color:#fff;
-    font-size: 18px;
-    margin: 10px 10px 10px 0;
-    padding: 12px 25px;
-
+    font-weight: bold;
+    text-decoration: none;
 }
 
-.botao-enviar{
-    display:block;
-    background: #e63946;
-    color: #fff;
-    font-size: 18px;
-    margin:20px 0 0 0;
-    padding: 14px 30px;
-
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
-.formulario{
-    background:#e8ecff;
-    margin:20px 0;
-    padding:25px;
 
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px 12px;
+    transition: 0.3s;
 }
-.campo-formulario{
-    display: block;
-    width:90%;
+
+.menu a:hover {
+    color: #78b7e8;
+}
+
+
+/* =====================================
+   SEÇÕES GERAIS
+===================================== */
+
+section {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 45px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(20, 43, 73, 0.06);
+}
+
+h1 {
+    color: #142b49;
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #142b49;
+    font-size: 30px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #2878b8;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #2878b8;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+p {
     font-size: 16px;
-    color:#333;
-    background:#fff;
-    margin:8px 0 18px 0;
-    padding: 10px;
+    margin-bottom: 15px;
+    color: #465466;
+}
 
-}
-.rotulo-campo{
-    color: #2d3a8c;
-    font-size: 17px;
-    margin: 10px 0 0 0;
-
-}
-.lista-campo{
-    color: #2d3a8c;
-    font-size: 17px;
-    margin:10px 0 0 0;
-
-}
-.lista-contato{
-    margin:15px 0;
-    padding: 0 0 0 25px;
-}
-.texto-secundario{
-    color: #666;
+.texto-secundario {
+    color: #718096;
     font-size: 16px;
-    
 }
 
-#apresentacao{
-    background: #e8ecff;
+
+/* =====================================
+   APRESENTAÇÃO INICIAL
+===================================== */
+
+#inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: #eaf1f8;
+    padding: 60px;
 }
-#habilidades{
-    background: #fff;
+
+.apresentacao {
+    flex: 1;
 }
-#trajetoria{
-    background:#fff7e0;
+
+.subtitulo {
+    display: inline-block;
+    color: #2878b8;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
 }
-#projetos{
-    background:#e8f7ee;
+
+#inicio h1 {
+    font-size: 46px;
+}
+
+#inicio h2 {
+    font-size: 23px;
+    color: #2878b8;
+    border: none;
+    margin-bottom: 20px;
+}
+
+.foto {
+    flex: 0 0 260px;
+}
+
+.foto img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #ffffff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =====================================
+   BOTÕES
+===================================== */
+
+.botao {
+    display: inline-block;
+    background: #142b49;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 15px 10px 0 0;
+    padding: 13px 24px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #2878b8;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   SOBRE MIM
+===================================== */
+
+#sobre {
+    background: #ffffff;
+}
+
+
+/* =====================================
+   COMPETÊNCIAS E HABILIDADES
+===================================== */
+
+#habilidades {
+    background: #ffffff;
+}
+
+#conhecimentos {
+    background: #eaf1f8;
+}
+
+.cartao-habilidade {
+    display: inline-block;
+    vertical-align: top;
+    width: 47%;
+    min-height: 190px;
+    background: #f3f6fa;
+    color: #263442;
+    margin: 10px 1%;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #2878b8;
+    box-shadow: 0 3px 10px rgba(20, 43, 73, 0.06);
+    transition: 0.3s;
+}
+
+.cartao-habilidade:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(20, 43, 73, 0.12);
+}
+
+.cartao-habilidade h3 {
+    color: #142b49;
+}
+
+.cartao-habilidade p {
+    font-size: 15px;
+}
+
+
+/* =====================================
+   PROJETOS
+===================================== */
+
+#projetos {
+    background: #ffffff;
+}
+
+#projetos .cartao-habilidade {
+    background: #eaf1f8;
+}
+
+#projetos span {
+    color: #2878b8;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.observacao {
+    color: #718096;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   PERFIL PROFISSIONAL
+===================================== */
+
+#perfil {
+    background: #eaf1f8;
+}
+
+ul {
+    margin: 15px 0;
+    padding-left: 25px;
+}
+
+li {
+    color: #465466;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+
+/* =====================================
+   CONTATO
+===================================== */
+
+#contato {
+    background: #142b49;
+    text-align: center;
+}
+
+#contato h2 {
+    color: #ffffff;
+    border-color: #78b7e8;
+}
+
+#contato p {
+    color: #eaf1f8;
+}
+
+#contato .botao {
+    background: #2878b8;
+}
+
+#contato .botao:hover {
+    background: #ffffff;
+    color: #142b49;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    background: #0d1e33;
+    color: #ffffff;
+    text-align: center;
+    font-size: 14px;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    color: #dce5ef;
+    font-size: 14px;
+    margin: 5px;
+}
+
+
+/* =====================================
+   LINKS
+===================================== */
+
+a {
+    transition: 0.3s;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+   TABLETS E CELULARES
+===================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        justify-content: center;
+    }
+
+    section {
+        width: 92%;
+        margin: 25px auto;
+        padding: 25px;
+    }
+
+    #inicio {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    #inicio h1 {
+        font-size: 34px;
+    }
+
+    #inicio h2 {
+        font-size: 19px;
+    }
+
+    .foto {
+        flex: auto;
+    }
+
+    .foto img {
+        width: 200px;
+        height: 240px;
+    }
+
+    .cartao-habilidade {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
 
 }
-#secao-formulario{
-    background:#fff;
+
+
+/* =====================================
+   CELULARES PEQUENOS
+===================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .menu {
+        gap: 5px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    #inicio h1 {
+        font-size: 29px;
+    }
+
+    #inicio h2 {
+        font-size: 17px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    .botao {
+        font-size: 14px;
+        padding: 11px 17px;
+    }
 
 }
-#secao-redes{
-    background:#e8ecff;
+
+
+/* =====================================
+   TRAJETÓRIA DE APRENDIZADO
+===================================== */
+
+#trajetoria {
+    background: #ffffff;
 }
-#titulo-principal{
-    color:#e63946;
-    font-size:44px;
+
+#trajetoria .cartao-habilidade {
+    background: #eaf1f8;
 }
+
+
+/* =====================================
+   OBJETIVOS PROFISSIONAIS
+===================================== */
+
+#objetivos {
+    background: #eaf1f8;
+}
+
+#objetivos ol {
+    padding-left: 25px;
+}
+
+#objetivos li {
+    margin: 12px 0;
+    padding-left: 5px;
+}
+
+
+/* =====================================
+   PROJETOS
+===================================== */
+
+#projetos {
+    background: #ffffff;
+}
+
+#projetos .cartao-habilidade {
+    min-height: 230px;
+}
+
+
+/* =====================================
+   AJUSTES PARA CELULARES
+===================================== */
+
+@media (max-width: 768px) {
+
+    #trajetoria .cartao-habilidade,
+    #projetos .cartao-habilidade {
+        width: 100%;
+        min-height: auto;
+        margin: 12px 0;
+    }
+
+}
+
