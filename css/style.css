@@ -296,3 +296,51 @@ footer p {
         padding: 22px;
     }
 }
+
+
+/* =====================================
+   OBJETIVOS PROFISSIONAIS
+===================================== */
+
+#objetivos {
+    background: #eaf1f8;
+}
+
+#objetivos ol {
+    padding-left: 25px;
+}
+
+#objetivos li {
+    margin: 12px 0;
+    padding-left: 5px;
+}
+
+
+/* =====================================
+   PROJETOS
+===================================== */
+
+#projetos {
+    background: #ffffff;
+}
+
+#projetos .cartao-habilidade {
+    min-height: 230px;
+}
+
+
+/* =====================================
+   AJUSTES PARA CELULARES
+===================================== */
+
+@media (max-width: 768px) {
+
+    #trajetoria .cartao-habilidade,
+    #projetos .cartao-habilidade {
+        width: 100%;
+        min-height: auto;
+        margin: 12px 0;
+    }
+
+}
+
