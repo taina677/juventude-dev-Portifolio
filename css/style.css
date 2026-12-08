@@ -15,6 +15,7 @@ body {
     line-height: 1.7;
 }
 
+
 /* MENU */
 
 header {
@@ -43,6 +44,7 @@ nav {
 .menu-link:hover {
     color: #a45bd6;
 }
+
 
 /* APRESENTAÇÃO */
 
@@ -106,6 +108,7 @@ nav {
     font-size: 18px;
 }
 
+
 /* BOTÕES */
 
 .botao {
@@ -136,6 +139,7 @@ nav {
     color: white;
 }
 
+
 /* SEÇÕES */
 
 .secao {
@@ -154,6 +158,84 @@ nav {
     color: #65576e;
     margin: 12px 0;
 }
+
+
+/* CARROSSEL DE FOTOS */
+
+.carrossel-portfolio {
+    max-width: 550px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.carrossel-portfolio .carousel-inner {
+    border-radius: 15px;
+}
+
+.imagem-carrossel {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(80, 40, 110, 0.12);
+}
+
+.legenda-carrossel {
+    font-size: 14px;
+    color: #65576e;
+    margin: 15px 45px 35px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* SETAS DO CARROSSEL */
+
+.carrossel-portfolio .carousel-control-prev,
+.carrossel-portfolio .carousel-control-next {
+    width: 12%;
+    height: 400px;
+    top: 0;
+    bottom: auto;
+    opacity: 0.8;
+}
+
+.carrossel-portfolio .carousel-control-prev:hover,
+.carrossel-portfolio .carousel-control-next:hover {
+    opacity: 1;
+}
+
+.carrossel-portfolio .carousel-control-prev-icon,
+.carrossel-portfolio .carousel-control-next-icon {
+    background-color: #9255b9;
+    border-radius: 50%;
+    padding: 20px;
+    background-size: 50%;
+}
+
+/* INDICADORES DO CARROSSEL */
+
+.carrossel-portfolio .carousel-indicators {
+    position: relative;
+    margin: 15px 0 0;
+    gap: 8px;
+}
+
+.carrossel-portfolio .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #9255b9;
+    border: none;
+    opacity: 0.4;
+}
+
+.carrossel-portfolio .carousel-indicators button.active {
+    opacity: 1;
+}
+
 
 /* EXPERIÊNCIA */
 
@@ -191,6 +273,7 @@ nav {
     font-weight: bold;
 }
 
+
 /* HABILIDADES */
 
 .texto-secundario {
@@ -221,6 +304,7 @@ nav {
     margin-bottom: 10px;
 }
 
+
 /* CONTATO */
 
 #contato {
@@ -246,6 +330,7 @@ nav {
     font-weight: bold;
 }
 
+
 /* RODAPÉ */
 
 footer {
@@ -259,6 +344,7 @@ footer {
 footer p {
     color: white;
 }
+
 
 /* RESPONSIVIDADE */
 
@@ -295,6 +381,31 @@ footer p {
     .cartao-experiencia {
         padding: 22px;
     }
+
+    /* CARROSSEL NO CELULAR */
+
+    .carrossel-portfolio {
+        width: 100%;
+        margin: 25px auto;
+    }
+
+    .imagem-carrossel {
+        width: 100%;
+        max-width: 320px;
+        height: 320px;
+    }
+
+    .carrossel-portfolio .carousel-control-prev,
+    .carrossel-portfolio .carousel-control-next {
+        height: 320px;
+        width: 15%;
+    }
+
+    .legenda-carrossel {
+        font-size: 13px;
+        margin: 12px 30px 30px;
+    }
+
 }
 
 
@@ -343,4 +454,3 @@ footer p {
     }
 
 }
-
